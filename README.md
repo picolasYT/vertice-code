@@ -5,8 +5,6 @@ agentes en paralelo sobre Vértice API.
 
 **Estado: versión preliminar.** Probada en Linux; todavía no en un Windows real. El instalador está en [Releases](https://github.com/picolasYT/vertice-code/releases).
 
-La versión anterior para Android está en la rama [`primera-version`](https://github.com/picolasYT/vertice-code/tree/primera-version).
-
 ## Uso en Windows
 
 1. Instalá [Git para Windows](https://git-scm.com/download/win). El equipo lo necesita para aislar el trabajo de cada agente.
